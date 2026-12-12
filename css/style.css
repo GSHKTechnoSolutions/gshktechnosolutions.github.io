@@ -28,7 +28,7 @@ a { color: inherit; }
 .top { position: sticky; top: 0; z-index: 5; background: rgba(244, 247, 251, .94); backdrop-filter: blur(0.5rem); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4rem; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 0.625rem; text-decoration: none; font: 700 1.15rem/1 var(--display); letter-spacing: -.01em; }
-.brand svg { width: 2.125rem; height: 2.125rem; }
+.brand img { height: 2.5rem; width: auto; display: block; }
 .nav { display: flex; gap: 0.375rem; flex-wrap: wrap; }
 .nav a { text-decoration: none; padding: 0.5rem 0.75rem; border-radius: 0.5rem; font-weight: 500; font-size: .98rem; }
 .nav a:hover { background: var(--tint); }

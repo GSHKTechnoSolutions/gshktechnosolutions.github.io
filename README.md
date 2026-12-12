@@ -18,14 +18,16 @@ Fonts (Bricolage Grotesque and Instrument Sans) load from Google Fonts when you 
 
 ## Things to change later
 - Director's note: `index.html`, section `#director` (there is a comment where to add more).
-- Contact email: `hsassociatespvtltd@gmail.com` appears in `index.html` and `yaadghar.html`. Replace with your company email once you have a domain.
+- Contact email: `support.yaadghar@gshktechnosolutions.in` appears in `index.html` and `yaadghar.html`. Replace with your company email once you have a domain.
 - The contact form opens the visitor's email app. To receive messages on the site itself you would need a form service or server.
 - The `legal/` pages name GSHK Techno Solutions as the operator and match the app (copied from the app's `legal/site` folder). After any change to the app's policy text, run `node legal/build.js` there and copy the pages here again.
 - Add your registered office address and CIN to the footer once the company is registered.
 - To add a new app: copy a `tag` block in `index.html` (section `#products`) and make a new page like `yaadghar.html`.
 
 ## Logo and colours
-Logo: the "Spiral" mark (G outside, S inside, H in the centre). Files: `assets/logo-gsh-light.svg`, `assets/logo-gsh-dark.svg`, `assets/favicon.svg`.
+Domain: the CNAME file holds gshktechnosolutions.in (keep it, or GitHub Pages loses the custom domain).
+
+Logo: the GSHK hexagon mark. Files: `assets/logo-mark.png` (header), `assets/logo-full.png` (with name), `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/og.png` (link preview). Company name on the site: GSHK Techno Solutions LLP.
 Colours (in `css/style.css`): navy #0B3D91 and deep navy #082A66, teal #00A884, orange #FF8A00.
 
 ## Security notes
